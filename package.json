@@ -2,7 +2,7 @@
   "name": "python-smart-docstrings",
   "displayName": "Python Smart Docstrings",
   "description": "Automatically generates function and class docstrings",
-  "version": "1.0.1",
+  "version": "1.0.2",
   "publisher": "Mommy-Of-Light",
   "repository": {
     "type": "git",
