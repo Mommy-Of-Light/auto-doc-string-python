@@ -96,6 +96,15 @@ Install Smart Docstrings from a `.vsix` package:
 
 Designed for Python files in Visual Studio Code.
 
+## Contact
+
+**Developer:** Mommy-Of-Light
+
+**GitHub:** https://github.com/Mommy-Of-Light
+
+For bug reports, suggestions, and feature requests, please open a
+[GitHub Issue](https://github.com/Mommy-Of-Light/auto-doc-string-python/issues).
+
 ## License
 
 MIT
