@@ -1,0 +1,41 @@
+{
+  "name": "python-smart-docstrings",
+  "displayName": "Python Smart Docstrings",
+  "description": "Automatically generates function and class docstrings",
+  "version": "1.0.0",
+  "publisher": "local",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/Mommy-Of-Light/auto-doc-string-python.git"
+  },
+  "license": "MIT",
+  "engines": {
+    "vscode": "^1.85.0"
+  },
+  "categories": [
+    "Programming Languages"
+  ],
+  "activationEvents": [
+    "onLanguage:python"
+  ],
+  "main": "./extension.js",
+  "contributes": {
+    "keybindings": [
+      {
+        "command": "smartDocstrings.nextPlaceholder",
+        "title": "Smart Docstrings: Next Placeholder",
+        "key": "tab",
+        "when": "editorTextFocus && smartDocstrings.placeholdersActive && !inlineSuggestionVisible && !suggestWidgetVisible"
+      },
+      {
+        "command": "smartDocstrings.previousPlaceholder",
+        "title": "Smart Docstrings: Previous Placeholder",
+        "key": "shift+tab",
+        "when": "editorTextFocus && smartDocstrings.placeholdersActive && !inlineSuggestionVisible && !suggestWidgetVisible"
+      }
+    ]
+  },
+  "devDependencies": {
+    "@vscode/vsce": "^4.1.1"
+  }
+}

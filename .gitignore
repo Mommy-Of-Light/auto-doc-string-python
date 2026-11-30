@@ -1,0 +1,31 @@
+# Dependencies
+node_modules/
+
+# VS Code development files
+.vscode-test/
+.vscode/
+
+# Build output
+*.vsix
+out/
+dist/
+
+# Logs
+npm-debug.log*
+yarn-debug.log*
+pnpm-debug.log*
+
+# Operating system files
+.DS_Store
+Thumbs.db
+Desktop.ini
+
+# Environment variables and secrets
+.env
+.env.*
+!.env.example
+
+# Temporary files
+*.tmp
+*.temp
+*.bak
