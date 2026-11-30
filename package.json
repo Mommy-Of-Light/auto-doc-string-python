@@ -3,6 +3,7 @@
   "displayName": "Python Smart Docstrings",
   "description": "Automatically generates function and class docstrings",
   "version": "1.0.2",
+  "icon": "images/icon.png",
   "publisher": "Mommy-Of-Light",
   "repository": {
     "type": "git",
